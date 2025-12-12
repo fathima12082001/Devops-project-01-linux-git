@@ -1,0 +1,44 @@
+1. pwd
+   - shows current directory
+
+2. ls -l
+   - list files with permissions and detail
+
+3. cd /home
+   - change directory
+
+4. mkdir myfolder
+   - create a directory
+
+5. touch file.txt
+   -create and empty file
+
+6. cp file.txt backup.txt
+   - copy file
+
+7. mv file.txt newfile.txt
+   - move/rename files
+
+8. rm backup.txt
+   - remove/del files
+
+9. cat newfile.txt
+   - show file contents
+
+10. nano/vi/vim 
+    - edit a file
+
+11. grep root /etc/passwd
+    - search text
+
+12. find / -name newfile.txt
+    - search files
+
+13. tar -cvf files.tar myfolder/
+    - create compressed archive
+
+14. chmod 755 file.txt
+    - change permissions
+
+15. systemctl status ssh
+    - manage system services
